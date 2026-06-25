@@ -1,0 +1,43 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light dark;
+}
+
+html, body {
+  height: 100%;
+}
+
+body {
+  @apply bg-slate-50 text-slate-900 antialiased;
+}
+
+.dark body {
+  @apply bg-slate-950 text-slate-100;
+}
+
+/* Subtle scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-thumb {
+  @apply bg-slate-300 dark:bg-slate-700 rounded;
+}
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-slate-400 dark:bg-slate-600;
+}
+
+.prose-chat { @apply break-words; overflow-wrap: anywhere; }
+.prose-chat p { margin: 0.4rem 0; }
+.prose-chat ul { @apply list-disc pl-5 my-2; }
+.prose-chat ol { @apply list-decimal pl-5 my-2; }
+.prose-chat code {
+  @apply bg-slate-100 dark:bg-slate-800 px-1 py-0.5 rounded text-sm;
+}
+.prose-chat pre {
+  @apply bg-slate-100 dark:bg-slate-800 p-3 rounded my-2 overflow-auto text-sm;
+}
+.prose-chat a { @apply text-brand-600 dark:text-brand-300 underline; }
